@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Biomas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: black;
+      color: white;
+    }
+
+    .contenedor {
+      display: grid;
+      grid-template-areas: 
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100vh;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    header {
+      grid-area: header;
+      background: rgb(96, 255, 33);
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      grid-area: nav;
+      background: rgba(95, 90, 18, 0.8);
+      padding: 20px;
+    }
+
+    main {
+      grid-area: main;
+      background: rgba(2, 87, 59, 0.8);
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    aside {
+      grid-area: aside;
+      background: rgba(33, 250, 87, 0.8);
+      padding: 20px;
+    }
+
+    footer {
+      grid-area: footer;
+      background: rgb(161, 129, 22);
+      text-align: center;
+      padding: 15px;
+    }
+
+    main img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <header>
+      <h1>Los Biomas</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li>Inicio</li>
+        <li>Galería</li>
+        <li>Contacto</li>
+      </ul>
+    </nav>
+
+<main>
+  <img src="imagenes\tundra.jpeg" alt="espacio 1">
+  <img src="imagenes\selva.jpeg" alt="espacio 2">
+  <img src="imagenes\savana.jpeg" alt="espacio 3">
+  <img src="imagenes\pradera.jpeg" alt="espacio 4">
+  <img src="imagenes\manglar.jpeg" alt="espacio 6">
+  <img src="imagenes\humedal4.jpeg" alt="espacio 7">
+  <img src="imagenes\estepa.jpeg" alt="espacio 8">
+  <img src="imagenes\desierto.jpeg" alt="espacio 9">
+</main>
+
+    <aside>
+      <h2>Datos curiosos</h2>
+      <p>la selva amazónica produce entre el 16% y el 20% del oxígeno del planeta, pero al mismo tiempo, por la gran cantidad de organismos que habitan allí y se descomponen, también consume casi la misma cantidad de oxígeno en sus propios procesos biológicos.</p>
+    </aside>
+
+    <footer>
+      <p>© 2025 Los Biomas</p>
+    </footer>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+></div>
+
+
+
+
+  
+</body>
+</html>
